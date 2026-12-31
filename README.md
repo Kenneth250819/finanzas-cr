@@ -84,6 +84,17 @@ npm run typecheck  # verificación de tipos de TypeScript
 npm run lint       # ESLint con configuración de Expo
 ```
 
+## Descargar el APK
+
+La primera versión está publicada en GitHub Releases:
+
+**https://github.com/Kenneth250819/finanzas-cr/releases/latest**
+
+1. Abre el enlace en el navegador del teléfono Android.
+2. Descarga `finanzas-cr-1.0.0.apk`.
+3. Toca el archivo descargado y permite la instalación desde esa fuente.
+4. Instala y abre la app. No necesita Expo Go ni computadora.
+
 ## Generar el APK
 
 La app usa el paquete Android `com.finanzascr.app`, versión `1.0.0` y `versionCode` 1. El perfil `production` de `eas.json` genera un APK instalable.
